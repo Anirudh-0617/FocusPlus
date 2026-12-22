@@ -14,10 +14,10 @@ FocusPlus is an intelligent study companion that helps you manage your study sch
 
 ```sh
 # Clone the repository
-git clone <YOUR_GIT_URL>
+git clone https://github.com/Anirudh-0617/FocusPlus.git
 
 # Navigate to the project directory
-cd focusplus-main
+cd FocusPlus
 
 # Install dependencies
 npm install
@@ -30,7 +30,7 @@ The application will be available at `http://localhost:8080`
 
 ### Environment Setup
 
-Create a `.env` file in the root directory with the following variables:
+Copy `.env.example` to `.env` in the root directory and fill in the following values:
 
 ```env
 VITE_SUPABASE_URL=your_supabase_url
