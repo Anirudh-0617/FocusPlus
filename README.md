@@ -34,7 +34,7 @@ Copy `.env.example` to `.env` in the root directory and fill in the following va
 
 ```env
 VITE_SUPABASE_URL=your_supabase_url
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
 ```
 
 For Supabase Edge Functions, configure the following secret:
@@ -97,7 +97,7 @@ This project can be deployed to any static hosting service that supports React a
 
 Make sure to configure these environment variables in your hosting platform:
 - `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_ANON_KEY`
+- `VITE_SUPABASE_PUBLISHABLE_KEY`
 
 ### Supabase Edge Functions
 
